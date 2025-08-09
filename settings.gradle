@@ -1,0 +1,2 @@
+rootProject.name = "rawg-extension-repo"
+include(":repo:en.rawg")
